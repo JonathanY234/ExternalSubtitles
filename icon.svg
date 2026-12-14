@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="-1 0 135.46667 135.46667"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="icon.svg"
+   inkscape:export-filename="icon.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.94"
+     inkscape:cx="284.79381"
+     inkscape:cy="259.02062"
+     inkscape:window-width="1920"
+     inkscape:window-height="1010"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="true">
+    <sodipodi:guide
+       position="50.87092,51.045491"
+       orientation="0,-1"
+       id="guide18"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="55.412737,55.342847"
+       orientation="0,-1"
+       id="guide19"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="118.37998,70.03163"
+       orientation="1,0"
+       id="guide20"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="19.151481,76.037796"
+       orientation="1,0"
+       id="guide21"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <rect
+       x="80.952381"
+       y="179.59184"
+       width="382.31293"
+       height="314.28571"
+       id="rect9" />
+    <rect
+       x="81.632653"
+       y="159.86395"
+       width="319.04762"
+       height="151.02041"
+       id="rect8" />
+    <filter
+       inkscape:collect="always"
+       style="color-interpolation-filters:sRGB"
+       id="filter8"
+       x="-0.026240397"
+       y="-0.032277418"
+       width="1.0524808"
+       height="1.090632">
+      <feGaussianBlur
+         inkscape:collect="always"
+         stdDeviation="0.093978348"
+         id="feGaussianBlur8" />
+    </filter>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       id="rect1"
+       style="opacity:1;mix-blend-mode:normal;fill:none;stroke:#ffffff;stroke-width:6.35;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers;filter:url(#filter8)"
+       d="m 24.976192,26.785962 c -12.763356,0 -23.0389036,10.275031 -23.0389036,23.038387 v 35.817969 c 0,11.318018 8.0799476,20.679362 18.8097046,22.654432 l 0.751375,4.82606 2.962093,19.01693 14.987716,-12.07317 14.135055,-11.38587 h 54.907238 c 12.76336,0 23.03891,-10.275026 23.03891,-23.038382 V 49.824349 c 0,-12.763356 -10.27555,-23.038387 -23.03891,-23.038387 z"
+       transform="matrix(0.92084333,0,0,0.92008585,5.2823863,1.8702701)" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-1,0)"
+       id="text8"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;opacity:1;fill:none;stroke:#000000;stroke-width:24;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.21547492,0,0,0.17354309,32.359199,-3.6708713)"
+       id="text9"
+       style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:266.667px;font-family:'Open Sans';-inkscape-font-specification:'Open Sans, Bold Italic';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect9);display:inline;opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"><tspan
+         x="80.953125"
+         y="415.87183"
+         id="tspan2">ES</tspan></text>
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect10"
+       width="48.069336"
+       height="5.6552162"
+       x="18.300564"
+       y="84.603401"
+       ry="2.8276081" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect13"
+       width="13.642162"
+       height="5.7652564"
+       x="68.654854"
+       y="84.54837"
+       ry="2.8826282" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect14"
+       width="32.760296"
+       height="5.6960502"
+       x="84.425171"
+       y="84.582977"
+       ry="2.8480251" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect21"
+       width="32.760296"
+       height="5.6960502"
+       x="18.256178"
+       y="74.283974"
+       ry="2.8480251" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect22"
+       width="13.642162"
+       height="5.7652564"
+       x="53.230526"
+       y="74.385757"
+       ry="2.8826282" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect23"
+       width="48.069336"
+       height="5.6552162"
+       x="69.107155"
+       y="74.304398"
+       ry="2.8276081" />
+  </g>
+</svg>
