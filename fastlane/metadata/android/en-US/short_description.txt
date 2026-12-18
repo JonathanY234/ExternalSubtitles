@@ -1,0 +1,1 @@
+App to show subtitles on a phone when integrated subtitles are not avaliable.

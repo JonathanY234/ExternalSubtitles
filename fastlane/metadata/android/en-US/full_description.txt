@@ -1,0 +1,15 @@
+External Subtitles is a standalone subtitle player for Android that allows you to display subtitles independently of video playback.
+
+Designed for situations where built-in subtitles are unavailable or of poor quality, the app allows you to use your Android device as a dedicated subtitle display.
+
+The minimalist interface uses white text on a black background, suitable for dark environments without unnecessary visual distractions.
+
+The application aims to provide a simple and accessible way to enjoy films and other media without being limited by the subtitle capabilities of the original playback device.
+
+It was designed primarily for those with hearing loss for whom the use of subtitles is critical for understanding and enjoying films.
+
+Features:
+- Play locally saved subtitles offline.
+- Supports SRT format subtitle files (.srt) or a ZIP archive with .srt within
+- Built-in playback controls to synchronise subtitles with video playback.
+- Support for both portrait and landscape orientations.
